@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Groceries",
+    "content": "Milk, eggs, coffee, and whole wheat bread."
+  },
+  {
+    "title": "Study Node",
+    "content": "Practice the fs module using async/await tonight."
+  }
+]
